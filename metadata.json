@@ -1,0 +1,6 @@
+{
+  "name": "Putchlinkr",
+  "description": "Brand-agnostic AI-powered backlink prospecting, contact discovery, and outreach platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
